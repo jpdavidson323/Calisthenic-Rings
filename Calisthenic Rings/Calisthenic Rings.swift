@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct BBRWorkoutApp: App {
+struct CalisthenicRingsApp: App {
     @StateObject private var store = AppStore()
 
     var body: some Scene {
